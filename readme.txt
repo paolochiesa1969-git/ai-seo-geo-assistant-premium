@@ -22,6 +22,9 @@ che in un componente aggiuntivo sono attesi e corretti.
 
 == Changelog ==
 
+= 2.1.0 =
+* Richiede il plugin base 2.1.0 o più recente: con un base più vecchio il componente resta spento e mostra l'avviso di aggiornamento (prima bastava la 1.99.882).
+
 = 1.99.988 =
 * Rinominato in `aisa-ai-seo-geo-assistant-premium`, allineato allo slug del plugin base.
 * Accoglie le funzioni spostate fuori dal pacchetto pubblico: applicazione dei fix del SEO Doctor e SEO Consultant.
