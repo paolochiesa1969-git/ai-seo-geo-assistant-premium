@@ -22,6 +22,9 @@ che in un componente aggiuntivo sono attesi e corretti.
 
 == Changelog ==
 
+= 3.0.0 =
+* Richiede il plugin base 3.0.0 o più recente: con un base più vecchio il componente resta spento e mostra l'avviso di aggiornamento (prima bastava la 2.1.0).
+
 = 2.1.0 =
 * Richiede il plugin base 2.1.0 o più recente: con un base più vecchio il componente resta spento e mostra l'avviso di aggiornamento (prima bastava la 1.99.882).
 

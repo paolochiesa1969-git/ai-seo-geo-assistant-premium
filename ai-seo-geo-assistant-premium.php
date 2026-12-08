@@ -3,7 +3,7 @@
  * Plugin Name:       AISA — AI SEO & GEO Assistant — Premium
  * Plugin URI:        https://aiseoassistant.io
  * Description:       Componente Premium di AISA — AI SEO & GEO Assistant: One-Click SEO, Bulk SEO & GEO, automazione programmata, Extended SEO & Rotation. Si installa accanto al plugin free; le funzioni si attivano con licenza valida.
- * Version:           2.1.0
+ * Version:           3.0.0
  * Author:            Ingenium Project
  * Author URI:        https://ingenium-project.com
  * Text Domain:       ai-seo-geo-assistant-premium
@@ -24,8 +24,8 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'AISA_PREMIUM_VERSION', '2.1.0' );
-define( 'AISA_PREMIUM_MIN_FREE', '2.1.0' ); // 07/12/2026: il companion 2.1.0 usa Aisa_Geo_Questions, Aisa_Google_*, nuovi metodi di Geo Radar/Link Check/Seo History che il free 2.0.9 non ha → con un free più vecchio resta spento con l'avviso «aggiorna il free» (prima 1.99.882). Free più nuovo = sempre ok.
+define( 'AISA_PREMIUM_VERSION', '3.0.0' );
+define( 'AISA_PREMIUM_MIN_FREE', '3.0.0' ); // 08/12/2026: il companion 3.0 usa Aisa_Foundation (Builder, Sync, abilities della Foundation), Aisa_Admin_Nav e Aisa_Settings::apply_attachment_alt() (chiamata senza guardia da Aisa_Geometrix_Fix) che il free 2.1.0 non ha (prima 2.1.0). 07/12/2026: il companion 2.1.0 usa Aisa_Geo_Questions, Aisa_Google_*, nuovi metodi di Geo Radar/Link Check/Seo History che il free 2.0.9 non ha → con un free più vecchio resta spento con l'avviso «aggiorna il free» (prima 1.99.882). Free più nuovo = sempre ok.
 define( 'AISA_PREMIUM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AISA_PREMIUM_URL', plugin_dir_url( __FILE__ ) );
 
