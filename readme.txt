@@ -1,7 +1,7 @@
 === AISA — AI SEO & GEO Assistant Premium ===
 Contributors: ingeniumproject
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 1.99.998
 License: GPLv2 or later
