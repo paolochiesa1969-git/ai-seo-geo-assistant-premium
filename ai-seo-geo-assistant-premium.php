@@ -58,6 +58,9 @@ foreach ( [
 	// 📖 Leggibilità, fase 1b: «Split long sentences» nel pannello Clarity (anteprima prima/dopo,
 	// applicazione solo delle frasi scelte). Lo script readability-rewrite.js sta in assets/js/.
 	'Aisa_Readability_Rewrite' => 'includes/class-aisa-readability-rewrite.php',
+	// 🧾 3.0 (11/12/2026): llms.txt written with AI. The .org free keeps the free rebuild; the button and the
+	// AI branch come from here (hook 'aisa_llmstxt_actions' + filter 'aisa_llmstxt_ai_document' of the free).
+	'Aisa_Llmstxt_Ai' => 'includes/foundation-premium/class-aisa-llmstxt-ai.php',
 ] as $aisa_premium_class => $aisa_premium_inc ) {
 	if ( ! class_exists( $aisa_premium_class ) && file_exists( AISA_PREMIUM_DIR . $aisa_premium_inc ) ) {
 		require_once AISA_PREMIUM_DIR . $aisa_premium_inc;
@@ -195,6 +198,8 @@ final class Aisa_Premium {
 			if ( class_exists( 'Aisa_Abilities_Pro' ) ) new Aisa_Abilities_Pro();
 			if ( class_exists( 'Aisa_Schema_Corrections' ) ) new Aisa_Schema_Corrections();
 			if ( class_exists( 'Aisa_Readability_Rewrite' ) && class_exists( 'Aisa_Readability' ) ) new Aisa_Readability_Rewrite();
+			// 3.0: «Regenerate with AI» for the llms.txt (only where the free has no button of its own).
+			if ( class_exists( 'Aisa_Llmstxt_Ai' ) && class_exists( 'Aisa_Settings' ) && method_exists( 'Aisa_Settings', 'llmstxt_ai_builtin' ) ) Aisa_Llmstxt_Ai::boot();
 		}
 
 		// Punto di registrazione di eventuali estensioni pro esterne.
